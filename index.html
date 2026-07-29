@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <!-- Form Section -->
+        <section class="form-section">
+            <div class="header-badge">✨ Modern UI</div>
+            <h1>Profile Generator</h1>
+            <form id="profileForm">
+                <div class="input-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="e.g., T" required autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="roleTitle">Role/Title</label>
+                    <input type="text" id="roleTitle" placeholder="e.g., Frontend Developer" required autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="skillTag">Skill Tag</label>
+                    <input type="text" id="skillTag" placeholder="e.g., JavaScript" required autocomplete="off">
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <span>Generate Card</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+            </form>
+        </section>
+
+        <!-- Card Container Section (Hidden Initially) -->
+        <section id="cardContainer" class="card-section hidden">
+            <div class="profile-card" id="profileCard">
+                <div class="card-avatar">
+                    <div class="avatar-glow"></div>
+                </div>
+                <h2 id="displayFullName">Full Name</h2>
+                <p id="displayRoleTitle">Role / Title</p>
+                <div class="badge-wrapper">
+                    <span id="displaySkillTag" class="skill-badge">Skill Tag</span>
+                </div>
+            </div>
+            
+            <button id="downloadBtn" class="btn-download">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Save / Download PDF
+            </button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
